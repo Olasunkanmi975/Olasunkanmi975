@@ -28,18 +28,9 @@ With expertise in both frontend and backend technologies, I'm committed to writi
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Olasunkanmi975&layout=compact&theme=radical)
 
-## 🌟 Featured Projects
-
-- **[Project Name](#)** - Brief description of your project
-- **[Project Name](#)** - Brief description of your project
-- **[Project Name](#)** - Brief description of your project
-
-> 💡 **Note**: Update the project links and descriptions above with your actual repositories!
-
 ## 🤝 Let's Connect
 
 - **Email**: [kamarudeenabubakar87@gmail.com](mailto:kamarudeenabubakar87@gmail.com)
-- **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
 - **GitHub**: [github.com/Olasunkanmi975](https://github.com/Olasunkanmi975)
 
 ## 💬 Interests
