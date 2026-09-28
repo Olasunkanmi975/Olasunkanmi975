@@ -38,8 +38,7 @@ With expertise in both frontend and backend technologies, I'm committed to writi
 - ⚡ Building performant, scalable applications
 - 🌐 Exploring cloud technologies and DevOps
 - 📖 Learning best practices in system design
-- 🔧 Mentoring junior developers
-
+  
 ## 📈 2026 Goals
 
 - [ ] Master Go for backend microservices
