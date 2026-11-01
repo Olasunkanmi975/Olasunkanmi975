@@ -22,11 +22,6 @@ With expertise in both frontend and backend technologies, I'm committed to writi
 -  Contributing to open-source projects
 -  Sharing knowledge about full-stack development
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Olasunkanmi975&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Olasunkanmi975&layout=compact&theme=radical)
 
 ##  Let's Connect
 
