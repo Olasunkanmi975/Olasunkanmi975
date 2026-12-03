@@ -7,7 +7,7 @@ Final-Year B.Sc. Cybersecurity Undergraduate at **Miva Open University** · Form
 [![Interactive AI Demo](https://img.shields.io/badge/Live%20Demo-RAG%20%26%20Agent%20Eval-38BDF8?style=for-the-badge&logo=python&logoColor=0A0A0C)](https://cybersec-portfolio-olive.vercel.app/ai-demo.html)
 [![ATS Resume](https://img.shields.io/badge/Resume-ATS%20PDF-10B981?style=for-the-badge)](https://cybersec-portfolio-olive.vercel.app/resume.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-kamzentertainer-212C42?style=for-the-badge)](https://tryhackme.com/p/kamzentertainer)
+
 
 ---
 
